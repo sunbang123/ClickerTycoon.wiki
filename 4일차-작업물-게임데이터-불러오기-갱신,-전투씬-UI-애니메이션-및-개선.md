@@ -1,14 +1,15 @@
 > 작성자: 김선영
 
 
-https://github.com/user-attachments/assets/1c28aeef-8d52-4943-94d1-26438ec1f383
 
-#### 구현요소
+#### UI 구현요소
 
 - UI 애니메이션 (바다, 나무)
 - 플레이어와 보스 몬스터 Slider 스타일개선
 
 * * *
+
+##### 로직 구현
 
 <img width="262" height="127" alt="image" src="https://github.com/user-attachments/assets/5a514ec6-caca-41bc-b290-6f475838195f" />
 
