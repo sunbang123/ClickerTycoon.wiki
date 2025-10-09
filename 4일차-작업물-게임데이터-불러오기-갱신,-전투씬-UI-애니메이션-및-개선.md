@@ -1,6 +1,8 @@
 > 작성자: 김선영
 
 
+https://github.com/user-attachments/assets/c52979ab-fefd-4f16-998c-b7165777cd00
+
 
 #### UI 구현요소
 
