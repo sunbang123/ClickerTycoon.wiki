@@ -10,6 +10,55 @@ https://github.com/user-attachments/assets/1c28aeef-8d52-4943-94d1-26438ec1f383
 
 * * *
 
+<img width="262" height="127" alt="image" src="https://github.com/user-attachments/assets/5a514ec6-caca-41bc-b290-6f475838195f" />
+
+- 승리할때마다 플레이어의 레벨이 1 오르고 인게임 Wave의 단계도 1 오른다.
+- DontDestroyOnLoad로 데이터 매니저를 둬서 플레이어 데이터를 관리.
+- 게임 데이터는 enum 자료형 구조를 사용. 플레이어 데이터는 게임 오브젝트에 부착하지 않고 new PlayerData(); new 연산자를 통해 생성.
+
+<details>
+
+```
+public enum GameData // 게임 데이터 자료형
+{
+    Player_Level,
+    Wave_Level,
+    Gold,
+}
+
+public class PlayerData
+{
+    public Dictionary<GameData, int> battleData = new Dictionary<GameData, int>()
+    {
+        { GameData.Player_Level, 1 },
+        { GameData.Wave_Level, 1 },
+        { GameData.Gold, 1000 },
+    };
+      ...
+}
+
+public class DataManager : MonoBehaviour
+{
+    public static DataManager instance;
+    public PlayerData playerData;
+
+    private void Awake()
+    {
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+
+            // new로 생성! 게임 오브젝트에 부착되는 클래스가 아니라서.
+            playerData = new PlayerData();
+        }
+           ...
+    }
+}
+```
+
+</details>
+
 # 미구현된 계획
 
 - 몬스터 사냥횟수 / 플레이어 사망횟수당 성의 마나와 보스몬스터의 궁극기 게이지가 참.
