@@ -55,6 +55,31 @@ public class DataManager : MonoBehaviour
            ...
     }
 }
+
+...
+// 인게임에서 설정방법
+    // 데이터 가져오기
+    private void Awake()
+    {
+        _waveNum = DataManager.instance.playerData.GetData(GameData.Wave_Level);
+        _playerLv = DataManager.instance.playerData.GetData(GameData.Player_Level);
+    }
+
+    void Start()
+    {
+        t_wave.text = $"Wave {_waveNum}";
+        instance = this;
+    }
+    // 데이터 갱신
+    public void NextWave()
+    {
+        DataManager.instance.playerData.SetData(GameData.Wave_Level, ++_waveNum);
+    }
+    public void LevelUp()
+    {
+        DataManager.instance.playerData.SetData(GameData.Player_Level, ++_playerLv);
+        Debug.Log($"Player Level Up! New Level: {_playerLv}");
+    }
 ```
 
 </details>
