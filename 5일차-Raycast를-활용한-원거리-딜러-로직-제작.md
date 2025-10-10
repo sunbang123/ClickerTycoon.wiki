@@ -42,5 +42,6 @@ if (hit.collider == null) return;
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/19cbbd3c-c518-402f-81d1-2ca033043840" />
 
-- 맵 사이에 장애물을 두었다! 전투가 끝나면 보물상자가 열리도록 하는게 어떨까?
+- 맵 사이에 장애물을 두었다! 탑 위에 보물상자를 배치했다.
 - 상자 보상은 각각 다르게 작용하도록
+- 전투 점수가 있는데 일정 점수에 도달하면 상자가 자동으로 열림. 일종의 이스터에그
