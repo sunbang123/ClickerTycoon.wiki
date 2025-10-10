@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/bc817aa9-4d25-4cc7-b002-71614bbf230c
 
 - 원형 Collider를 두어 자신의 Collider 바깥쪽으로 Ray를 쏜다. Ray에 관통한 적을 공격!
 - 자신의 Collider에 닿으면 Ray는 자신을 반환하기 때문에 바깥쪽에 쏜다. Ray에 닿은 물체를 전부 가져올수 있지만 비효율적이다.
-- 테스트를 위해 OnTriggerEnter로 Ray를 감지하도록 했다.
+- 테스트를 위해 사거리에 다가오면 즉시 넉백하도록 OnTriggerEnter를 사용했다.
 - 추후 전투 시스템을 위해 OnTriggerStay로 전투상황을 지속 감지, 몬스터가 원거리 딜러에게 다가오도록 테스트 해볼 예정
 
 #### 핵심코드
