@@ -6,6 +6,7 @@ https://github.com/user-attachments/assets/bc817aa9-4d25-4cc7-b002-71614bbf230c
 - 자신의 Collider에 닿으면 Ray는 자신을 반환하기 때문에 바깥쪽에 쏜다. Ray에 닿은 물체를 전부 가져올수 있지만 비효율적이다.
 - 테스트를 위해 사거리에 다가오면 즉시 넉백하도록 OnTriggerEnter를 사용했다.
 - 추후 전투 시스템을 위해 OnTriggerStay로 전투상황을 지속 감지, 몬스터가 원거리 딜러에게 다가오도록 테스트 해볼 예정
+- 빨간 Ray Line이 아군이 쏜 광선이고 초록색 Ray Line이 몬스터가 쏜 광선이다.
 
 #### 핵심코드
 
