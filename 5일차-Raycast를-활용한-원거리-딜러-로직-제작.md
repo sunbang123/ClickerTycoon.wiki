@@ -37,3 +37,10 @@ if (hit.collider == null) return;
 ... // 전투 로직
 
 ```
+
+#### UI 개선
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/19cbbd3c-c518-402f-81d1-2ca033043840" />
+
+- 맵 사이에 장애물을 두었다! 전투가 끝나면 보물상자가 열리도록 하는게 어떨까?
+- 상자 보상은 각각 다르게 작용하도록
