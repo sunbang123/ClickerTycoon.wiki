@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/c52979ab-fefd-4f16-998c-b7165777cd00
 - DontDestroyOnLoad로 데이터 매니저를 두고 플레이어 데이터를 관리.
 - 승리할때마다 플레이어의 레벨이 1 오르고 인게임 Wave의 단계도 1 오른다.
 
-<details>
+<details open>
 
 ```csharp
 public enum GameData // 게임 데이터 자료형
