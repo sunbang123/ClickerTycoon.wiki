@@ -2,7 +2,7 @@
 
 로비 씬
 
-<img width="598" height="844" alt="image" src="https://github.com/user-attachments/assets/76143321-dff1-4381-bfa0-88b23b1eb193" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/76143321-dff1-4381-bfa0-88b23b1eb193" />
 
 
 - UI 설계
@@ -14,7 +14,7 @@
 
 인게임 씬
 
-<img width="598" height="838" alt="image" src="https://github.com/user-attachments/assets/75db5ab1-e717-4be7-9e59-b7d5e73f6e9c" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/75db5ab1-e717-4be7-9e59-b7d5e73f6e9c" />
 
 - UI 설계
     - 2D 스크롤 뷰 구성
